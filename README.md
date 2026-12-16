@@ -13,15 +13,15 @@ since the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-20 10:21 UTC
+## Latest list — 2026-12-16 10:19 UTC
 
-New providers published between 2026-11-20 09:20 UTC and 2026-11-20 10:21 UTC.
+New providers published between 2026-12-16 09:21 UTC and 2026-12-16 10:19 UTC.
 
-[Full CSV](data/new-terraform-providers-2026-11-20T10-21-05-671963Z.csv)
+[Full CSV](data/new-terraform-providers-2026-12-16T10-19-26-564553Z.csv)
 
 | Published (UTC) | Provider | Namespace | Version | Description |
 | :-------------- | :------- | :-------- | :------ | :---------- |
-| 2026-11-20 09:26:46 | [shieldome/shieldome](https://registry.terraform.io/providers/shieldome/shieldome) | shieldome | 0.1.0 |  |
+| 2026-12-16 09:50:00 | [svalabs/storagegrid](https://registry.terraform.io/providers/svalabs/storagegrid) | svalabs | 1.0.0 | NetApp StorageGrid S3 Provider for Terraform |
 
 ## Data source
 
