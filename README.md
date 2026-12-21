@@ -13,15 +13,15 @@ since the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 09:20 UTC
+## Latest list — 2026-12-21 14:20 UTC
 
-New providers published between 2026-12-18 08:21 UTC and 2026-12-18 09:20 UTC.
+New providers published between 2026-12-21 13:19 UTC and 2026-12-21 14:20 UTC.
 
-[Full CSV](data/new-terraform-providers-2026-12-18T09-20-32-093882Z.csv)
+[Full CSV](data/new-terraform-providers-2026-12-21T14-20-24-023325Z.csv)
 
 | Published (UTC) | Provider | Namespace | Version | Description |
 | :-------------- | :------- | :-------- | :------ | :---------- |
-| 2026-12-18 09:13:59 | [agentmail-to/agentmail](https://registry.terraform.io/providers/agentmail-to/agentmail) | agentmail-to | 0.2.0 |  |
+| 2026-12-21 13:45:21 | [abtme/pfrest](https://registry.terraform.io/providers/abtme/pfrest) | abtme | 0.1.0 |  |
 
 ## Data source
 
