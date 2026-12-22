@@ -13,15 +13,15 @@ since the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 19:22 UTC
+## Latest list — 2026-12-22 14:21 UTC
 
-New providers published between 2026-12-21 18:18 UTC and 2026-12-21 19:22 UTC.
+New providers published between 2026-12-22 13:21 UTC and 2026-12-22 14:21 UTC.
 
-[Full CSV](data/new-terraform-providers-2026-12-21T19-22-06-406668Z.csv)
+[Full CSV](data/new-terraform-providers-2026-12-22T14-21-15-399859Z.csv)
 
 | Published (UTC) | Provider | Namespace | Version | Description |
 | :-------------- | :------- | :-------- | :------ | :---------- |
-| 2026-12-21 18:29:40 | [realm-security/realm](https://registry.terraform.io/providers/realm-security/realm) | realm-security | 0.1.0 |  |
+| 2026-12-22 13:35:48 | [scorplionn/vyos](https://registry.terraform.io/providers/scorplionn/vyos) | scorplionn | 0.1.4 |  |
 
 ## Data source
 
