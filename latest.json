@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "count": 5023,
+    "count": 5028,
     "path": "data/terraform-providers-baseline.txt.lzma"
   },
   "list": {
@@ -10,5 +10,5 @@
     "to": "2026-12-22T14:21:15.399859Z"
   },
   "source_truncated": false,
-  "window": "2026-12-26T09:21:16.115917Z"
+  "window": "2026-12-26T10:19:44.357956Z"
 }
