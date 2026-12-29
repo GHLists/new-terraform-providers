@@ -1,14 +1,14 @@
 {
   "baseline": {
-    "count": 5039,
+    "count": 5045,
     "path": "data/terraform-providers-baseline.txt.lzma"
   },
   "list": {
     "count": 1,
-    "from": "2026-12-22T13:21:58.069742Z",
-    "path": "data/new-terraform-providers-2026-12-22T14-21-15-399859Z.csv",
-    "to": "2026-12-22T14:21:15.399859Z"
+    "from": "2026-12-29T11:19:47.994416Z",
+    "path": "data/new-terraform-providers-2026-12-29T12-22-11-349476Z.csv",
+    "to": "2026-12-29T12:22:11.349476Z"
   },
   "source_truncated": false,
-  "window": "2026-12-29T11:19:47.994416Z"
+  "window": "2026-12-29T12:22:11.349476Z"
 }
